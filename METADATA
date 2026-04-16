@@ -3,11 +3,12 @@
 # For more info, check https://cs.android.com/android/platform/superproject/+/master:tools/external_updater/README.md
 
 third_party {
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/aduggan/rmi4utils.git"
+    version: "f1387312b45de0e3524dc27ccaf806366506f7bb"
+    closest_version: "v1.3.12"
   }
-  version: "v1.3.12"
   license_type: NOTICE
   last_upgrade_date {
     year: 2022
